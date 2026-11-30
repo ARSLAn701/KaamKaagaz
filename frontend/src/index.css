@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #0F1B33;
+  --color-navy-900: #1B2A4A;
+  --color-navy-800: #24365E;
+  --color-navy-700: #2F467A;
+  --color-navy-100: #DCE3F0;
+  --color-navy-50: #EEF1F7;
+  --color-accent-500: #F97316;
+  --color-accent-600: #EA6A0A;
+  --color-accent-50: #FFF4EA;
+  --color-paper: #F8F7F4;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: #111827;
+  font-family: var(--font-sans);
+}
+
+input, select, textarea, button {
+  font-family: inherit;
+}
