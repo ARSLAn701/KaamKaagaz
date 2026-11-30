@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.db
+*.sqlite3
+
+# Node / frontend
+node_modules/
+dist/
+build/
+*.local
+*.tsbuildinfo
+
+# Env & secrets (never commit real keys)
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
